@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlmodel==0.0.22
+pydantic-settings==2.7.1
+jsonschema==4.23.0
+openai==1.59.7
+langgraph==1.1.10
+google-genai==1.53.0
+langchain-mcp-adapters==0.2.2
+lancedb==0.22.0
+pypdf==5.1.0

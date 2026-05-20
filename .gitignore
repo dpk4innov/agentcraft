@@ -1,0 +1,26 @@
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# LanceDB / vector store
+*.lance
+chroma_db/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.deps/
+
+# Next.js
+apps/web/.next/
+apps/web/node_modules/
+
+# Misc
+*.log
